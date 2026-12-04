@@ -1,4 +1,4 @@
-CREATE TABLE [raw].[raw_shopify_order_lines parquet] (
+CREATE TABLE [raw].[raw_shopify_order_lines] (
     [order_line_id]  BIGINT          NULL,
     [order_id]       BIGINT          NULL,
     [product_id]     BIGINT          NULL,
